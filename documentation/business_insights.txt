@@ -1,0 +1,17 @@
+E-COMMERCE SALES DATA ANALYSIS - BUSINESS INSIGHTS
+=======================================================
+
+1. Total Revenue: R$ 16,008,872.12
+2. Total Orders: 99,441
+3. Average Order Value: R$ 160.99
+4. Highest Revenue Category: health_beauty
+5. Most Used Payment Method: credit_card
+6. Most Common Order Status: delivered
+
+BUSINESS OBSERVATIONS
+------------------------------
+- The business generated R$ 16,008,872.12 in recorded payments.
+- The average order value is R$ 160.99.
+- health_beauty generated the highest product revenue.
+- credit_card was the most frequently used payment method.
+- delivered was the most common order status.
