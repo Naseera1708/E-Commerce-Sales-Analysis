@@ -85,36 +85,36 @@ styles = getSampleStyleSheet()
 main_heading = ParagraphStyle(
     "MainHeading",
     fontName=BOLD_FONT,
-    fontSize=16,
-    leading=21,
-    alignment=TA_CENTER,
-    spaceBefore=10,
-    spaceAfter=15
+    fontSize=14,
+    leading=22,
+    alignment=TA_LEFT,
+    spaceBefore=20,
+    spaceAfter=18
 )
 
 sub_heading = ParagraphStyle(
     "SubHeading",
     fontName=BOLD_FONT,
-    fontSize=14,
-    leading=19,
+    fontSize=12,
+    leading=21,
     alignment=TA_LEFT,
-    spaceBefore=12,
-    spaceAfter=9
+    spaceBefore=16,
+    spaceAfter=12
 )
 
 body_style = ParagraphStyle(
     "Body",
     fontName=NORMAL_FONT,
     fontSize=12,
-    leading=17,
+    leading=21,
     alignment=TA_JUSTIFY,
-    spaceAfter=10
+    spaceAfter=14
 )
 
 cover_title = ParagraphStyle(
     "CoverTitle",
     fontName=BOLD_FONT,
-    fontSize=17,
+    fontSize=18,
     leading=23,
     alignment=TA_CENTER
 )
@@ -330,9 +330,7 @@ else:
 # 8. COVER PAGE
 # --------------------------------------------------
 
-add_spacer(35)
-
-add_paragraph = add_paragraph
+add_spacer(65)
 
 story.append(
     Paragraph(
@@ -341,7 +339,7 @@ story.append(
     )
 )
 
-add_spacer(30)
+add_spacer(48)
 
 story.append(
     Paragraph(
@@ -350,7 +348,7 @@ story.append(
     )
 )
 
-add_spacer(35)
+add_spacer(55)
 
 story.append(
     Paragraph(
@@ -359,7 +357,7 @@ story.append(
     )
 )
 
-add_spacer(35)
+add_spacer(55)
 
 cover_information = [
     ("Submitted By", "Naseera Parveen M Y"),
@@ -374,10 +372,12 @@ for label, value in cover_information:
     story.append(
         Paragraph(f"<b>{label}</b>", cover_details)
     )
+
     story.append(
         Paragraph(value, cover_details)
     )
-    add_spacer(15)
+
+    add_spacer(23)
 
 story.append(PageBreak())
 
